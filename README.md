@@ -7,7 +7,7 @@ energy ≥ 80, and dies when energy reaches 0. The dish advances time with
 tick(), feeds all microbes, removes dead ones, and reports statistics.
 
 
-2. How to compile and run
+3. How to compile and run
 
 javac -d out src/*.java
 java -cp out Main
