@@ -5,7 +5,7 @@ public class Main {
         System.out.println("Invalid input -> " + invalid);
         System.out.println();
 
-        PetriDish dish = new PetriDish("Dish A", 12);
+        PetriDish dish = new PetriDish("Dish A", 18);
 
         dish.add(new Microbe("Assylkhan", "E.coli", 70, 1.0));
         dish.add(new Microbe("Bob", "Bacillus", 90, 1.5));
@@ -14,7 +14,7 @@ public class Main {
         dish.add(new Microbe("Champ", "E.coli", 85, 1.2));
         dish.add(invalid); // optional, doesnt count toward the 5
 
-        for (int t = 0; t < 10; t++) {
+        for (int t = 0; t < 20; t++) {
             if (t < 4) {
                 dish.feedAll(25);
             }
