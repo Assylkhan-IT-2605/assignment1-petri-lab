@@ -1,17 +1,17 @@
 Petri Lab – Assignment 1
 
-1. What the program does
+1. What the program does: 
 Simulates a Petri dish containing microbes. Each microbe has energy and size,
 eats food, spends energy every tick according to its size, can divide when
 energy ≥ 80, and dies when energy reaches 0. The dish advances time with
 tick(), feeds all microbes, removes dead ones, and reports statistics.
 
 
-3. How to compile and run
+2. How to compile and run
 
-javac -d out src/*.java
-java -cp out Main
-java -cp out PetriTests
+1. javac -d out src/*.java
+2. java -cp out Main
+3. java -cp out PetriTests
 
 
 3. 1 why is there no setter for species, energy and generation? 
